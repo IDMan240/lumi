@@ -1,10 +1,15 @@
+
 💡 Lumi — Pull to Illuminate
 
 An interactive authentication experience where a desk lamp controls the appearance of the Login and Sign Up interface.
 
+🎥 Project Demo
+
+["▶ Watch Lumi Screen Recording"](https://github.com/IDMan240/lumi/blob/main/Video/lv_0_20261127182442.mp4)
+
 🌐 Live Demo
 
-"View Lumi Live" (https://idman240.github.io/lumi/)
+https://idman240.github.io/lumi/
 
 📖 About the Project
 
@@ -44,7 +49,7 @@ Lumi is designed to work on desktop computers, tablets, and mobile phones.
 
 1. Clone this repository:
    
-   git clone https://github.com/IDMan240/lumi.git
+   [git clone](https://github.com/IDMan240/lumi.git)
 
 2. Open the project folder.
 
@@ -56,8 +61,7 @@ WHITEMAN HALLELUYAH
 
 Frontend Developer | Full-Stack Developer | Creative Designer
 
-- GitHub: "IDMan240" (https://github.com/IDMan240)
-- Portfolio: "Visit My Portfolio" (https://hallwhiteman.page.gd/)
+- Portfolio: ["Visit My Portfolio"](https://hallwhiteman.page.gd/)
 
 ---
 
