@@ -5,7 +5,7 @@ An interactive authentication experience where a desk lamp controls the appearan
 
 🎥 Project Demo
 
-["▶ Watch Lumi Screen Recording"](https://github.com/IDMan240/lumi/blob/main/Video/lv_0_20261127182442.mp4)
+[▶ WATCH LUMI SCREEN RECORDING](https://github.com/IDMan240/lumi/raw/refs/heads/main/Video/lv_0_20261127182442.mp4)
 
 🌐 Live Demo
 
